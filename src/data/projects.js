@@ -24,6 +24,8 @@ export const caseStudies = [
     eyebrow: 'Frontend · Real-time product',
     description: 'A responsive multi-room chat experience built for developers and communities.',
     accent: 'violet',
+    image: '/images/devchat/live-demo.webp',
+    liveUrl: 'https://chat-app-for-devs.vercel.app',
     role: 'Frontend Developer',
   },
   {

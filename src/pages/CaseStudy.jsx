@@ -28,7 +28,7 @@ const content = {
     challenge: 'The experience needed to feel immediate and readable across desktop and mobile while supporting real-time state changes.',
     contribution: 'Frontend architecture, responsive UI, Firebase authentication, Firestore listeners and interaction details.',
     process: ['Room structure', 'Message grouping', 'Presence indicators', 'Responsive mobile sidebar'],
-    outcome: 'A real-time React experience with Google sign-in, multiple chat rooms and live online presence.',
+    outcome: 'A real-time React experience with Google sign-in, multiple chat rooms and live online presence. The live demo is available at chat-app-for-devs.vercel.app.',
   },
   signalloop: {
     kicker: 'UX system · Product design',
