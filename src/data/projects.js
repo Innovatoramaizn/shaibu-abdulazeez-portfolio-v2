@@ -15,6 +15,8 @@ export const caseStudies = [
     eyebrow: 'Product design · Case study',
     description: 'A product experience shaped around helping people move from ideas to action.',
     accent: 'blue',
+    status: 'Under development',
+    role: 'Product Designer & Frontend Developer',
   },
   {
     slug: 'devchat',
@@ -22,6 +24,7 @@ export const caseStudies = [
     eyebrow: 'Frontend · Real-time product',
     description: 'A responsive multi-room chat experience built for developers and communities.',
     accent: 'violet',
+    role: 'Frontend Developer',
   },
   {
     slug: 'signalloop',
@@ -30,6 +33,7 @@ export const caseStudies = [
     description: 'A campus incident-management system connecting reports, triage and resolution.',
     accent: 'orange',
     image: '/images/signalloop/admin-overview.png',
+    role: 'Product Designer',
   },
 ]
 
