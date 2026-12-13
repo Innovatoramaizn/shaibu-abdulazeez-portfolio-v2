@@ -36,12 +36,13 @@ export const caseStudies = [
     accent: 'orange',
     image: '/images/signalloop/admin-overview.png',
     role: 'Product Designer',
+    liveUrl: 'https://team-byteforce-1i6q.onrender.com',
     repoUrl: 'https://github.com/Innovatoramaizn/Team-Byteforce-',
   },
 ]
 
 export const projects = [
-  { title: 'BizConnect', type: 'Project card', description: 'A focused digital experience for connecting businesses and opportunities.', tags: ['UI design', 'Frontend'], repoUrl: 'https://github.com/Innovatoramaizn/BizConnect' },
+  { title: 'BizConnect', type: 'Project card', description: 'A focused digital experience for connecting businesses and opportunities.', tags: ['UI design', 'Frontend'], liveUrl: 'https://bizconnect-kappa.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/BizConnect' },
   { title: 'BudgetTrac', type: 'Project card', description: 'A simple, practical way to understand daily spending and personal budgets.', tags: ['Product design', 'React'], liveUrl: 'https://budget-trac-ten.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/budgetTrac' },
   { title: 'Digital Lab', type: 'Project card', description: 'An offline-first virtual laboratory for practical science learning in Nigeria.', tags: ['UX concept', 'Three.js'], repoUrl: 'https://github.com/Innovatoramaizn/digital-lab' },
 ]
