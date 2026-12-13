@@ -30,22 +30,24 @@ function App() {
     <div id="top" className="app-shell">
       <Nav />
       <main>
-        <section className="hero section-wrap">
+        <section className="hero hero-centered section-wrap">
+          <div className="hero-noise" />
           <motion.div initial="hidden" animate="visible" variants={fadeUp} className="hero-copy">
-            <p className="eyebrow"><Sparkles size={15} /> Product Designer & Frontend Developer</p>
-            <h1>I design digital products that feel clear, useful and alive.</h1>
+            <p className="eyebrow hero-eyebrow"><Sparkles size={15} /> Product Designer & Frontend Developer</p>
+            <h1>I design digital products that feel <span>clear, useful and alive.</span></h1>
             <p className="hero-lede">I move between product thinking, interface design and frontend code to turn complex ideas into thoughtful experiences.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#work">Explore selected work <ArrowUpRight size={17} /></a>
+              <a className="button button-primary neo-button" href="#work">Explore selected work <ArrowUpRight size={17} /></a>
               <a className="text-link" href="#contact">Let’s work together <MoveUpRight size={15} /></a>
             </div>
           </motion.div>
-          <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }} className="hero-art" aria-label="Abstract interface composition">
-            <div className="hero-orbit orbit-one" />
-            <div className="hero-orbit orbit-two" />
-            <div className="hero-card hero-card-main"><span className="card-kicker">Currently exploring</span><strong>How thoughtful systems<br />make products easier to use.</strong><span className="card-line" /></div>
-            <div className="hero-card hero-card-note"><span>01</span><strong>design<br />→ code</strong></div>
-            <div className="hero-card hero-card-tag">Product thinking</div>
+          <motion.div initial={{ opacity: 0, scale: 0.82 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1, delay: 0.12, ease: [0.16, 1, 0.3, 1] }} className="hero-electric" aria-label="Animated abstract design and code composition">
+            <div className="electric-grid" />
+            <div className="electric-ring ring-a" /><div className="electric-ring ring-b" /><div className="electric-ring ring-c" />
+            <div className="electric-bolt bolt-a" /><div className="electric-bolt bolt-b" />
+            <div className="glass-panel glass-panel-main"><span className="card-kicker">Currently exploring</span><strong>How thoughtful systems<br />make products easier to use.</strong><span className="card-line" /></div>
+            <div className="glass-panel glass-panel-note"><span>01</span><strong>design<br />→ code</strong></div>
+            <div className="glass-chip chip-top">PRODUCT THINKING</div><div className="glass-chip chip-bottom">BUILD WITH INTENT</div>
           </motion.div>
         </section>
 
@@ -54,7 +56,7 @@ function App() {
           <div className="case-grid">
             {caseStudies.map((project, index) => (
               <motion.a whileHover={{ y: -6 }} transition={{ duration: 0.2 }} className={`project-tile project-${project.accent} ${index === 0 ? 'project-featured' : ''}`} href={project.liveUrl || '#'} target={project.liveUrl ? '_blank' : undefined} rel="noreferrer" key={project.slug}>
-                <div className="tile-visual"><span className="tile-number">0{index + 1}</span><div className="tile-surface"><span>{project.title}</span><i /></div></div>
+                <div className="tile-visual"><span className="tile-number">0{index + 1}</span>{project.image ? <img className="tile-image" src={project.image} alt={`${project.title} project preview`} /> : <div className="tile-surface"><span>{project.title}</span><i /></div>}</div>
                 <div className="tile-meta"><div><p className="eyebrow">{project.eyebrow}</p><h3>{project.title}</h3><p>{project.description}</p></div><ArrowUpRight size={20} /></div>
               </motion.a>
             ))}

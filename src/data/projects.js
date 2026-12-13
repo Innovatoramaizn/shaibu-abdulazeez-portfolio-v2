@@ -5,6 +5,7 @@ export const caseStudies = [
     eyebrow: 'Product design · Frontend',
     description: 'Designing trust into nature-based restoration for farmers, auditors and funders in Nigeria.',
     accent: 'green',
+    image: '/images/ecotrees/live-demo.webp',
     liveUrl: 'https://eco-trees.vercel.app',
     figmaUrl: 'https://www.figma.com/design/pTCSD7oqwOVsdmwIQd7ppq',
   },
@@ -28,6 +29,7 @@ export const caseStudies = [
     eyebrow: 'UX system · Product design',
     description: 'A campus incident-management system connecting reports, triage and resolution.',
     accent: 'orange',
+    image: '/images/signalloop/admin-overview.png',
   },
 ]
 
