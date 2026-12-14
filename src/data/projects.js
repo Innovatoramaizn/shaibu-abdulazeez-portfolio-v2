@@ -42,7 +42,7 @@ export const caseStudies = [
 ]
 
 export const projects = [
-  { title: 'BizConnect', type: 'Project card', description: 'A focused digital experience for connecting businesses and opportunities.', tags: ['UI design', 'Frontend'], liveUrl: 'https://bizconnect-kappa.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/BizConnect' },
-  { title: 'BudgetTrac', type: 'Project card', description: 'A simple, practical way to understand daily spending and personal budgets.', tags: ['Product design', 'React'], liveUrl: 'https://budget-trac-ten.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/budgetTrac' },
-  { title: 'Digital Lab', type: 'Project card', description: 'An offline-first virtual laboratory for practical science learning in Nigeria.', tags: ['UX concept', 'Three.js'], repoUrl: 'https://github.com/Innovatoramaizn/digital-lab' },
+  { title: 'BizConnect', type: 'Project card', description: 'A focused digital experience for connecting businesses and opportunities.', tags: ['UI design', 'Frontend'], image: '/images/projects/bizconnect.webp', liveUrl: 'https://bizconnect-kappa.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/BizConnect' },
+  { title: 'BudgetTrac', type: 'Project card', description: 'A simple, practical way to understand daily spending and personal budgets.', tags: ['Product design', 'React'], image: '/images/projects/budgettrac.webp', liveUrl: 'https://budget-trac-ten.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/budgetTrac' },
+  { title: 'Digital Lab', type: 'Project card', description: 'An offline-first virtual laboratory for practical science learning in Nigeria.', tags: ['UX concept', 'Three.js'], image: '/images/projects/digital-lab.webp', repoUrl: 'https://github.com/Innovatoramaizn/digital-lab' },
 ]
