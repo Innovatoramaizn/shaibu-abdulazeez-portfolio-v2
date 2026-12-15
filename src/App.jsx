@@ -13,6 +13,7 @@ const skillGroups = [
   { icon: faPenRuler, label: 'Product design', description: 'Turning messy questions into clear, useful product experiences.', tools: ['UX / UI systems', 'User flows', 'Wireframes', 'Prototyping', 'Design thinking', 'Design systems'] },
   { icon: faCode, label: 'Frontend development', description: 'Building responsive interfaces that feel as considered as the design file.', tools: ['React', 'JavaScript', 'HTML & CSS', 'Vite', 'Tailwind CSS', 'Framer Motion', 'Firebase', 'Firestore'] },
   { icon: faLayerGroup, label: 'Workflow & tools', description: 'Keeping the handoff between idea, interface and browser intentional.', tools: ['Figma', 'FigJam', 'Git / GitHub', 'Accessibility', 'Responsive UI', 'Component thinking'] },
+  { icon: faWandMagicSparkles, label: 'AI-assisted workflow', description: 'Using AI thoughtfully to explore ideas, move faster and improve the quality of the final experience.', tools: ['ChatGPT', 'Claude', 'GitHub Copilot', 'Manus'] },
 ]
 const moveElectricVisual = (event) => { const { currentTarget, clientX, clientY } = event; const rect = currentTarget.getBoundingClientRect(); const x = ((clientX - rect.left) / rect.width - 0.5) * 18; const y = ((clientY - rect.top) / rect.height - 0.5) * 14; currentTarget.style.setProperty('--pointer-x', `${x.toFixed(2)}px`); currentTarget.style.setProperty('--pointer-y', `${y.toFixed(2)}px`) }
 const resetElectricVisual = ({ currentTarget }) => { currentTarget.style.setProperty('--pointer-x', '0px'); currentTarget.style.setProperty('--pointer-y', '0px') }

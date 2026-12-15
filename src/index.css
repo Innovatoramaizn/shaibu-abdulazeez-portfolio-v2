@@ -176,6 +176,7 @@ body, .app-shell { transition: background-color .3s ease, color .3s ease; }
 .skill-row p { max-width: 440px; margin: 7px 0 0; color: #9fa79a; font-size: .78rem; line-height: 1.5; }
 .skill-row-2 .skill-card-icon { color: #9bb7ff; border-color: rgba(155,183,255,.45); background: rgba(155,183,255,.09); }
 .skill-row-3 .skill-card-icon { color: #dca0ff; border-color: rgba(220,160,255,.45); background: rgba(220,160,255,.09); }
+.skill-row-4 .skill-card-icon { color: #ffb36c; border-color: rgba(255,179,108,.45); background: rgba(255,179,108,.09); }
 .skill-row .skill-tags { padding-left: 94px; }
 :root[data-theme="light"] .skill-card { border-color: rgba(24,32,25,.16); background: linear-gradient(135deg, rgba(255,255,255,.78), rgba(255,255,255,.38)); box-shadow: 6px 6px 0 rgba(106,132,34,.15); }
 :root[data-theme="light"] .skill-card:nth-child(2) { box-shadow: 6px 6px 0 rgba(95,123,203,.16); }
