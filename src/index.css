@@ -222,3 +222,47 @@ body, .app-shell { transition: background-color .3s ease, color .3s ease; }
   .skill-row p { font-size: .74rem; }
   .skill-row .skill-tags { padding-left: 78px; }
 }
+@media (max-width: 480px) {
+  .section-wrap, .site-nav { width: min(calc(100% - 28px), 1180px); }
+  .hero-centered { min-height: 660px; gap: 25px; padding: 44px 0 62px; }
+  .profile-picture { width: 108px; height: 108px; margin-bottom: 16px; }
+  .hero-centered h1 { font-size: clamp(2.55rem, 13.6vw, 4.2rem); line-height: .94; letter-spacing: -.08em; }
+  .hero-centered .hero-lede { max-width: 310px; margin-top: 19px; font-size: .88rem; line-height: 1.5; }
+  .hero-actions { width: min(100%, 320px); flex-direction: column; align-items: stretch; gap: 13px; margin-top: 25px; }
+  .hero-actions .button, .hero-actions .text-link { justify-content: center; }
+  .hero-electric { height: 160px; }
+  .ring-a { width: min(220px, 80vw); height: 105px; }
+  .ring-b { width: min(285px, 104vw); height: 96px; }
+  .ring-c { width: min(345px, 126vw); height: 78px; }
+  .glass-panel-main { left: 3%; width: 84%; min-height: 132px; padding: 15px; }
+  .glass-panel-main strong { max-width: 205px; font-size: 1.08rem; }
+  .glass-panel-note { right: -2px; width: 68px; padding: 9px; gap: 14px; }
+  .glass-panel-note strong { font-size: .68rem; }
+  .glass-chip { padding: 6px 7px; font-size: .42rem; }
+  .chip-top { left: -3px; }
+  .chip-bottom { right: -4px; }
+  .skills-section { padding: 78px 0 90px; }
+  .skills-section .section-heading { gap: 15px; margin-bottom: 28px; }
+  .skills-section .section-heading h2 { font-size: clamp(2.25rem, 11vw, 3.5rem); }
+  .skills-lead { min-height: 360px; padding: 20px; }
+  .skills-lead h3 { margin-top: 34px; font-size: clamp(2.45rem, 12.5vw, 3.8rem); }
+  .skills-lead > p:not(.eyebrow) { font-size: .82rem; line-height: 1.55; }
+  .skills-ribbon { margin-top: 24px; }
+  .skills-groups { padding: 0 14px; }
+  .skill-row { gap: 14px; padding: 20px 0; }
+  .skill-row-top { grid-template-columns: 20px 38px minmax(0, 1fr); gap: 9px; }
+  .skill-row .skill-card-icon { width: 38px; height: 38px; }
+  .skill-row h3 { font-size: 1.08rem; }
+  .skill-row p { margin-top: 5px; font-size: .69rem; line-height: 1.45; }
+  .skill-row .skill-tags { padding-left: 67px; gap: 5px; }
+  .skill-row .skill-tags span { padding: 6px 7px; font-size: .53rem; }
+}
+@media (max-width: 360px) {
+  .hero-centered h1 { font-size: 2.45rem; }
+  .hero-electric { height: 148px; }
+  .glass-panel-main strong { max-width: 185px; font-size: 1rem; }
+  .glass-panel-note { width: 62px; }
+  .skill-row-top { grid-template-columns: 18px 34px minmax(0, 1fr); gap: 7px; }
+  .skill-row .skill-card-icon { width: 34px; height: 34px; }
+  .skill-row .skill-tags { padding-left: 59px; }
+}
