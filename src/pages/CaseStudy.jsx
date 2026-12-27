@@ -13,6 +13,15 @@ const content = {
     process: ['Role-based workspaces', 'Farm boundary and evidence flows', 'Auditor review systems', 'Marketplace transparency'],
     outcome: 'A working MVP that gives each role a clear next step while keeping the restoration record visible from farm to marketplace.',
   },
+  mynewcase: {
+    kicker: 'Product design · Frontend',
+    intro: 'A new project built on the Figma prototype provided.',
+    context: 'This case study explores the Figma prototype linked above, focusing on user flows and visual design.',
+    challenge: 'Integrating the prototype’s interactions into a responsive frontend while maintaining design intent.',
+    contribution: 'Product design, UI implementation, and frontend development based on the Figma prototype.',
+    process: ['Research and discovery', 'User flow mapping', 'High‑fidelity design in Figma', 'Frontend implementation with React and Tailwind', 'Testing and iteration'],
+    outcome: 'A fully functional web page that mirrors the Figma prototype and showcases the new design system.',
+  },
   buildup: {
     kicker: 'Product design · Frontend',
     intro: 'A product experience shaped around helping people move from ideas to action.',

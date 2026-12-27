@@ -39,10 +39,43 @@ export const caseStudies = [
     liveUrl: 'https://team-byteforce-1i6q.onrender.com',
     repoUrl: 'https://github.com/Innovatoramaizn/Team-Byteforce-',
   },
-]
+  {
+    slug: 'mynewcase',
+    title: 'New Case Study',
+    eyebrow: 'Product design · Frontend',
+    description: 'A new project built on the Figma prototype provided.',
+    accent: 'blue',
+    image: '/images/placeholder.webp',
+    liveUrl: 'https://www.figma.com/proto/zdPbar3eOaIviRLlWMQoQc',
+    figmaUrl: 'https://www.figma.com/design/zdPbar3eOaIviRLlWMQoQc?node-id=0-1',
+  },
+];
 
 export const projects = [
-  { title: 'BizConnect', type: 'Project card', description: 'A focused digital experience for connecting businesses and opportunities.', tags: ['UI design', 'Frontend'], image: '/images/projects/bizconnect.webp', liveUrl: 'https://bizconnect-kappa.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/BizConnect' },
-  { title: 'BudgetTrac', type: 'Project card', description: 'A simple, practical way to understand daily spending and personal budgets.', tags: ['Product design', 'React'], image: '/images/projects/budgettrac.webp', liveUrl: 'https://budget-trac-ten.vercel.app', repoUrl: 'https://github.com/Innovatoramaizn/budgetTrac' },
-  { title: 'Digital Lab', type: 'Project card', description: 'An offline-first virtual laboratory for practical science learning in Nigeria.', tags: ['UX concept', 'Three.js'], image: '/images/projects/digital-lab.webp', repoUrl: 'https://github.com/Innovatoramaizn/digital-lab' },
-]
+  {
+    title: 'BizConnect',
+    type: 'Project card',
+    description: 'A focused digital experience for connecting businesses and opportunities.',
+    tags: ['UI design', 'Frontend'],
+    image: '/images/projects/bizconnect.webp',
+    liveUrl: 'https://bizconnect-kappa.vercel.app',
+    repoUrl: 'https://github.com/Innovatoramaizn/BizConnect',
+  },
+  {
+    title: 'BudgetTrac',
+    type: 'Project card',
+    description: 'A simple, practical way to understand daily spending and personal budgets.',
+    tags: ['Product design', 'React'],
+    image: '/images/projects/budgettrac.webp',
+    liveUrl: 'https://budget-trac-ten.vercel.app',
+    repoUrl: 'https://github.com/Innovatoramaizn/budgetTrac',
+  },
+  {
+    title: 'Digital Lab',
+    type: 'Project card',
+    description: 'An offline-first virtual laboratory for practical science learning in Nigeria.',
+    tags: ['UX concept', 'Three.js'],
+    image: '/images/projects/digital-lab.webp',
+    repoUrl: 'https://github.com/Innovatoramaizn/digital-lab',
+  },
+];
